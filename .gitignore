@@ -1,0 +1,5 @@
+.pio
+.vscode
+/.ext
+**/.DS_Store
+Thumbs.db
